@@ -1,0 +1,125 @@
+# Getting started
+*Only UdonSharp is supported when creating your own plugins.
+Although it might be possible to use the node system to create plugins
+, we will not support it if you come asking for help.*
+
+To start creating a plugin right click in your Project tab and click
+`DisBoard Plugin` under `/UdonVR/` in your context menu.
+This makes a new UdonSharp Script with most of the basics needed filled in for you.
+
+The template will have a few things already created for you.
+
+## Namespace
+Your plugin will be pre-namespaced to `UdonVR.DisBoard.Plugins`
+<br>It's recommended to add your username to the end of the namespace so any plugin you create won't conflict with anyone else's.
+```csharp
+namespace UdonVR.DisBridge.Plugins.YourUsernameHere
+{
+```
+It's not *required* to do this, but is strongly recommended.
+
+## Pre-setup Variables
+You'll notice that your plugin already has a Variable setup.
+This is the Reference to the PluginManager which is where you'll be interacting with out API.
+you can read more about the API in the API section of this doc.
+
+## Pre-setup Methods
+There will be 2 methods included with the template. They are:
+```csharp
+private void Start()
+{
+    manager.AddPlugin(gameObject);
+}
+```
+and
+```csharp
+void _Init()
+{
+
+}
+```
+`Start()` is not recommend to use when creating DisBridge plugins.
+This is because of how it pulls the roles into VRChat. If you try access the PluginManager too early your plugin will crash when trying to access stuff that hasn't been initialized yet.
+It's recommend to use `_Init()` instead as the PluginManager will call `_Init()` on your plugin when it's ready for your plugin to start accessing the role information.
+
+# API
+## Overview
+*make sure you have our namespace referenced `using UdonVR.DisBridge` and the `PluginManager` referenced.
+<br>If you're using our template, these are done for you.*
+
+To start using the API, you can use the pre-setup Variable in the template called `manager`.
+
+## Public Methods
+All of the public methods inside of the PluginManager have tooltips and comments so your IDE should tell you
+what they do as you reference them. Despite that we've made a list of methods that you can access
+from the PluginManager here and lightly go over what they do.
+
+All of the `Is` methods return a bool.
+<br>`IsMember(int,VRCPlayerApi)` - Checks to see if the target player is a member of the specified role.
+<br>`IsSupporter(VRCPlayerApi)` - Checks to see if the target player is a Supporter
+<br>`IsStaff(VRCPlayerApi)` - Checks to see if the target player is a Staff member
+<br>`IsBooster(VRCPlayerApi)` - Checks to see if the target player is a Server Booster
+
+<br>`GetRoleDisplaynames(int)` - Returns a string array of player display names based of the selected Index.
+<br>`GetSupporterDisplaynames()` - Returns a string array with all of your supporter's display names.
+<br>`GetStaffDisplaynames()` - Returns a string array with all of your staff's display names.
+<br>`GetBoosterDisplaynames()` - Returns a string array of player Display Names.
+<br>`GetRole(int)` - Returns a list of player display names based of the selected Index.
+<br>`GetRoles()` - Returns a list of all the Role Containers.
+<br>`AddPlugin()` - Registers your plugin into the PluginManager for Initialization
+
+if you have any recommendations for the API, you can DM `BeastChild#0666` through Discord.
+<br>My DM's are open so if we share a server *(we should if you're using this bot)* you can just DM me.
+<br>I do not accept random friends requests, but will respond to DMs.
+
+## API examples
+
+This will check to see if the Local Player is a member of your highest role.
+```csharp
+if (manager.IsMember(0,Networking.LocalPlayer))
+{
+
+}
+```
+<br></br>
+This will check to see if the Local Player is in **ANY** role you have marked as a supporter role.
+```csharp
+if (manager.IsSupporter(Networking.LocalPlayer))
+{
+
+}
+```
+
+# Manual Setup
+Manual setup is not recommended. we supply you a template to use that has all of this setup for you.
+This is just for explaining what everything does in the template.
+
+## Manually Hooking into the system
+*If you're using the template this is done for you.*
+<br>The first thing you want to do is reference our namespace with `using UdonVR.DisBridge`.
+
+You then want to make a new variable for the PluginManager.
+<br>Add the line `[SerializeField] private PluginManager manager;` to reference the PluginManager.
+
+After you have the PluginManager referenced, you'd want to register yourself as a Plugin with the PluginManager.
+You can do that by adding `manager.AddPlugin(gameObject);` into your `Start()` method.
+```csharp
+private void Start()
+{
+    manager.AddPlugin(gameObject);
+}
+```
+This is telling the PluginManager "This Object has a plugin on it" so it knows to tell it when the lists are ready and your plugin should start Initializing.
+
+## Manual Plugin initialization
+
+When creating a plugin, you need to have our system tell your plugin when to start.
+This is because the system takes time to initialize so if you try to access the user
+list too early your plugin will break.
+To do this all you need to do is have a public method called `_Init`.
+```csharp
+public void _Init()
+{
+    //your code here
+}
+```
