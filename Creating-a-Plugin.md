@@ -4,13 +4,13 @@ Although it might be possible to use the node system to create plugins
 , we will not support it if you come asking for help.*
 
 To start creating a plugin right click in your Project tab and click
-`DisBoard Plugin` under `/UdonVR/` in your context menu.
+`DisBridge Plugin` under `/UdonVR/` in your context menu.
 This makes a new UdonSharp Script with most of the basics needed filled in for you.
 
 The template will have a few things already created for you.
 
 ## Namespace
-Your plugin will be pre-namespaced to `UdonVR.DisBoard.Plugins`
+Your plugin will be pre-namespaced to `UdonVR.DisBridge.Plugins`
 <br>It's recommended to add your username to the end of the namespace so any plugin you create won't conflict with anyone else's.
 ```csharp
 namespace UdonVR.DisBridge.Plugins.YourUsernameHere
