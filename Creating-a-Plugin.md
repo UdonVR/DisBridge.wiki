@@ -4,13 +4,13 @@ Although it might be possible to use the node system to create plugins
 , we will not support it if you come asking for help.*
 
 To start creating a plugin right click in your Project tab and click
-`DisBridge Plugin` under `/UdonVR/` in your context menu.
+`DisBoard Plugin` under `/UdonVR/` in your context menu.
 This makes a new UdonSharp Script with most of the basics needed filled in for you.
 
 The template will have a few things already created for you.
 
 ## Namespace
-Your plugin will be pre-namespaced to `UdonVR.DisBridge.Plugins`
+Your plugin will be pre-namespaced to `UdonVR.DisBoard.Plugins`
 <br>It's recommended to add your username to the end of the namespace so any plugin you create won't conflict with anyone else's.
 ```csharp
 namespace UdonVR.DisBridge.Plugins.YourUsernameHere
@@ -33,7 +33,7 @@ private void Start()
 ```
 and
 ```csharp
-void _Init()
+public void _Init()
 {
 
 }
@@ -41,6 +41,7 @@ void _Init()
 `Start()` is not recommend to use when creating DisBridge plugins.
 This is because of how it pulls the roles into VRChat. If you try access the PluginManager too early your plugin will crash when trying to access stuff that hasn't been initialized yet.
 It's recommend to use `_Init()` instead as the PluginManager will call `_Init()` on your plugin when it's ready for your plugin to start accessing the role information.
+<br><b><u>Make sure this method is public. if this method isn't public it cannot be initialized by the PluginManager.</u></b>
 
 # API
 ## Overview
@@ -49,7 +50,7 @@ It's recommend to use `_Init()` instead as the PluginManager will call `_Init()`
 
 To start using the API, you can use the pre-setup Variable in the template called `manager`.
 
-## Public Methods
+## Public Methods PluginManager
 All of the public methods inside of the PluginManager have tooltips and comments so your IDE should tell you
 what they do as you reference them. Despite that we've made a list of methods that you can access
 from the PluginManager here and lightly go over what they do.
@@ -67,6 +68,16 @@ All of the `Is` methods return a bool.
 <br>`GetRole(int)` - Returns a list of player display names based of the selected Index.
 <br>`GetRoles()` - Returns a list of all the Role Containers.
 <br>`AddPlugin()` - Registers your plugin into the PluginManager for Initialization
+
+## Public Methods RoleContainer
+
+<br>`GetMember()` - Returns a string array with all the members in this role.
+<br>`GetMemberCount()` - Returns how many members are in the role.
+<br>`AddMembersToArray` - Adds the members to bottom of the target string array and returns the merged string array.
+<br>`IsMember(VRCPlayerApi)` - Used to check if the player is a member of this role.
+<br>`IsRoleStaff()` - returns if the role is a Staff role.
+<br>`IsRoleBooster()` - returns if the role is your Booster role. -- <b>!!YOU CAN ONLY HAVE ONE OF THESE!!</b>
+<br>`IsRoleSupporter()` - returns if the role is a Supporter role.
 
 if you have any recommendations for the API, you can DM `BeastChild#0666` through Discord.
 <br>My DM's are open so if we share a server *(we should if you're using this bot)* you can just DM me.
