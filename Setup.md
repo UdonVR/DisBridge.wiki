@@ -15,6 +15,7 @@ Tier Breakdown:
 | Update Time      | Once a week                                                                | Once a Day                                                                           | Near Realtime*                                                                          |
 | Data Limitations | Limited                                                                    | Limited                                                                              | Unlimited                                                                               |
 |                  | Best suited for smaller creators not needing to update their worlds often. | Average creator looking to get quick updates but not needing anything time critical. | Best suited for event worlds potentially needing to swap out staff right before events. |
+
 *Near Realtime is estimated to be a 5 - 15min delay as long as nothing breaks or hangs. Any users that are in an instance also need to reload/rejoin the instance to receive the changes. Needing to reload/rejoin to receive changes applies to all tiers.*
 
 <br><B>Kofi:</b> http://kofi.udonvr.com <== Kofi is recommended
