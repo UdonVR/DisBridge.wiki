@@ -55,7 +55,7 @@ All of the public methods inside of the PluginManager have tooltips and comments
 what they do as you reference them. Despite that we've made a list of methods that you can access
 from the PluginManager here and lightly go over what they do.
 
-All of the `Is` methods return a bool.
+*All of the `Is` methods return a bool.*
 <br>`IsMember(int,VRCPlayerApi)` - Checks to see if the target player is a member of the specified role.
 <br>`IsSupporter(VRCPlayerApi)` - Checks to see if the target player is a Supporter
 <br>`IsStaff(VRCPlayerApi)` - Checks to see if the target player is a Staff member
@@ -67,13 +67,16 @@ All of the `Is` methods return a bool.
 <br>`GetBoosterDisplaynames()` - Returns a string array of player Display Names.
 <br>`GetRole(int)` - Returns a list of player display names based of the selected Index.
 <br>`GetRoles()` - Returns a list of all the Role Containers.
-<br>`AddPlugin()` - Registers your plugin into the PluginManager for Initialization
+<br>`AddPlugin(GameObject)` - Registers your plugin into the PluginManager for Initialization. Should be used with the local GameObject `gameObject`.
+<br>`log(string)` - Prints a debug log to the Console and to the Debugger if attached to the PluginManager.
 
 ## Public Methods RoleContainer
 
 <br>`GetMember()` - Returns a string array with all the members in this role.
 <br>`GetMemberCount()` - Returns how many members are in the role.
-<br>`AddMembersToArray` - Adds the members to bottom of the target string array and returns the merged string array.
+<br>`AddMembersToArray(string[])` - Adds the members to bottom of the target string array and returns the merged string array.
+
+*All of the `Is` methods return a bool.*
 <br>`IsMember(VRCPlayerApi)` - Used to check if the player is a member of this role.
 <br>`IsRoleStaff()` - returns if the role is a Staff role.
 <br>`IsRoleBooster()` - returns if the role is your Booster role. -- <b>!!YOU CAN ONLY HAVE ONE OF THESE!!</b>
