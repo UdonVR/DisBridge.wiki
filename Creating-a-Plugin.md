@@ -16,6 +16,13 @@ Your plugin will be pre-namespaced to `UdonVR.DisBoard.Plugins`
 namespace UdonVR.DisBridge.Plugins.YourUsernameHere
 {
 ```
+
+As an example,
+<br>If you username is `Tupper`, your namespace should look like this:
+```csharp
+namespace UdonVR.DisBridge.Plugins.Tupper
+{
+```
 It's not *required* to do this, but is strongly recommended.
 
 ## Pre-setup Variables
@@ -86,6 +93,11 @@ if you have any recommendations for the API, you can DM `BeastChild#0666` throug
 <br>My DM's are open so if we share a server *(we should if you're using this bot)* you can just DM me.
 <br>I do not accept random friends requests, but will respond to DMs.
 
+## Debugging
+The PluginManager has debugging built into it.
+Use the built-in method `log(string)` to print a debug log into the console and into the world if the debugging log is in use.
+<br>The debugging log is a plugin that you attach to the PluginManager just like any plugin and is found in your Hierarchy's Context menu.
+
 ## API examples
 
 This will check to see if the Local Player is a member of your highest role.
@@ -135,5 +147,38 @@ To do this all you need to do is have a public method called `_Init`.
 public void _Init()
 {
     //your code here
+}
+```
+
+## Template
+Here's the current template as of writing the docs for reference.
+<br>The template may have been updated since writing. you can always make yourself the Up-To-Date Plugin template from within Unity.
+```csharp
+using System;
+using UdonSharp;
+using UnityEngine;
+using VRC.SDKBase;
+using VRC.Udon;
+using UdonVR.DisBridge;
+
+namespace UdonVR.DisBridge.Plugins
+{
+    public class <TemplateClassName> : UdonSharpBehaviour
+    {
+        [SerializeField] private PluginManager manager;
+
+        //Built-in Start method. It's recommended to use "_Init()" instead of "Start" when making a DisBridge Plugin.
+        private void Start()
+        {
+            manager.AddPlugin(gameObject);
+        }
+
+        //Runs when DisBridge finishes pulling the roles.
+        //This is required to be Public for the PluginManager to Initialize your plugin
+        public void _Init()
+        {
+
+        }
+    }
 }
 ```
