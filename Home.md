@@ -8,4 +8,4 @@ The purpose for this service is to save you time having to manually keep track o
 
 We have pre-built plugins for DisBridge supplied to you with DisBridge and a fully documented "API" for creating your own plugins.
 
-If you'd like to know more about this, you can read the Wiki here, read through some of the plugins in this repo or you can come ask us on Discord. You can join the Discord with the button below.
+If you'd like to know more about this, you can read the Wiki here, read through some of the plugins in this repo or you can come ask us on Discord. You can join the Discord with the button below, or with this link/invite code: [dpuxmxr](http://discord.gg/dpuxmxr)
