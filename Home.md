@@ -15,3 +15,4 @@ If you'd like to know more about this, you can read the Wiki here, read through 
 Trusted by:
 <br>SpookyGhostBoo - The Black Cat
 <br>Sovern - Sovren's Chill home
+<br>Never Have I Ever: Automated - Twisty10000
