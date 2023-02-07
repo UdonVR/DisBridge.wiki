@@ -12,9 +12,9 @@ We have pre-built plugins for DisBridge supplied to you with DisBridge and a ful
 
 If you'd like to know more about this, you can read the Wiki here, read through some of the plugins in this repo or you can come ask us on Discord. You can join the Discord with the button below, or with this link/invite code: [mGAk7nd](http://discord.gg/mGAk7nd)
 
-Trusted by:
-<br>The Black Cat - SpookyGhostBoo
-<br>Sovren's Chill home - Sovern
-<br>Never Have I Ever: Automated - Twisty10000
-<br>Solar Cabins ˸˸˸ ソーラーキャビン - Artsy Glitch
+**Trusted by:**
+- The Black Cat - SpookyGhostBoo
+- Sovren's Chill home - Sovern
+- Never Have I Ever: Automated - Twisty10000
+- Solar Cabins ˸˸˸ ソーラーキャビン - Artsy Glitch
 <br>*Want your world here? DM me - BeastChild#0666*
