@@ -16,4 +16,5 @@ Trusted by:
 <br>The Black Cat - SpookyGhostBoo
 <br>Sovren's Chill home - Sovern
 <br>Never Have I Ever: Automated - Twisty10000
+<br>Solar Cabins ˸˸˸ ソーラーキャビン - Artsy Glitch
 <br>*Want your world here? DM me - BeastChild#0666*
