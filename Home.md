@@ -1,5 +1,8 @@
 Welcome to the DisBridge wiki!
 
+### DisBridge now has a free version available that doesn't link with the Discord bot and can be used as a standalone permission manager. <br>This version is available in the [releases page](https://github.com/UdonVR/DisBridge/releases) of this repo. 
+
+
 ## What is DisBridge
 DisBridge is a service that essentially links your Discord Server to your VRChat world.
 *<br>To put some more detail to that is, it's a Discord bot that reads users in selected Discord Roles, asks those Users what their VRChat accounts are, keeps track of their usernames, and updates all that information for you automatically in-world with no re-uploading required.*
