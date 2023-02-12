@@ -18,6 +18,7 @@ If you'd like to know more about this, you can read the Wiki here, read through 
 - Never Have I Ever: Automated - Twisty10000
 - Solar Cabins ˸˸˸ ソーラーキャビン - Artsy Glitch
 - OutCasted - WispyWoo
+- Crimson Memory - Digital
 
 **Clubs:**
 - KAIZEN
