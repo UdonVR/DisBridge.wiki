@@ -17,7 +17,18 @@ If you'd like to know more about this, you can read the Wiki here, read through 
 
 ### **30 day free trial available by request, please DM BeastChild#0666 via Discord.**
 
-**Trusted by:**
+## Key Features
+- Robust plugin system
+    - create your own or use the [included plugins](https://github.com/UdonVR/DisBridge/wiki/6.-Included-Plugins)!
+- Useable with or without the bot
+    - Disbridge's Unity package is fully usable without a subscription to the Discord bot. Meaning it can be used pretty much for free.
+- Data Encryption
+    - Any data imported from our bot is encrypted and cannot be tampered with.
+- Security Focused
+    - While nothing can be 100% tamper proof, we try to put in as many barriers as possible to deter tampering.
+
+## Trusted by
+**Worlds/Creators:**
 - [The Black Cat](https://vrchat.com/home/world/wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b) - SpookyGhostBoo
 - [Sovren's Chill home](https://vrchat.com/home/world/wrld_1b482eca-bede-4de8-88a8-bbb6ca7e24cd) - Sovern
 - [Never Have I Ever: Automated](https://vrchat.com/home/world/wrld_c51677d1-dca4-42a2-a749-03d7b0f1a4e8) - Twisty10000
