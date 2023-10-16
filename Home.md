@@ -18,12 +18,12 @@ If you'd like to know more about this, you can read the Wiki here, read through 
 ### **30 day free trial available by request, please DM BeastChild#0666 via Discord.**
 
 **Trusted by:**
-- The Black Cat - SpookyGhostBoo
-- Sovren's Chill home - Sovern
-- Never Have I Ever: Automated - Twisty10000
-- Solar Cabins ˸˸˸ ソーラーキャビン - Artsy Glitch
-- OutCasted - WispyWoo
-- Crimson Memory - Digital
+- [The Black Cat](https://vrchat.com/home/world/wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b) - SpookyGhostBoo
+- [Sovren's Chill home](https://vrchat.com/home/world/wrld_1b482eca-bede-4de8-88a8-bbb6ca7e24cd) - Sovern
+- [Never Have I Ever: Automated](https://vrchat.com/home/world/wrld_c51677d1-dca4-42a2-a749-03d7b0f1a4e8) - Twisty10000
+- [CyberLove Okinawa ˸˸˸ 沖縄](https://vrchat.com/home/world/wrld_f6f4bb4f-5abf-4fa4-b07d-dae59c182331) - Artsy Glitch
+- [OutCasted](https://vrchat.com/home/world/wrld_d6e5b0c0-745e-442b-8112-d792ce9ad1ae) - WispyWoo
+- [Transparency](https://vrchat.com/home/world/wrld_80925927-1902-4cdc-954e-7b9e50b69995) - Digital
 
 **Clubs:**
 - KAIZEN
