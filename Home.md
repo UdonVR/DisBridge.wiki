@@ -31,6 +31,7 @@ If you'd like to know more about this, you can read the Wiki here, read through 
 ## Trusted by
 **Worlds/Creators:**
 - [The Black Cat](https://vrchat.com/home/world/wrld_4cf554b4-430c-4f8f-b53e-1f294eed230b) - SpookyGhostBoo
+- [Cozy Calm](https://vrchat.com/home/world/wrld_1e0e3667-af03-4ce2-9399-30014a109c48) - Sam x Camille
 - [Sovren's Chill home](https://vrchat.com/home/world/wrld_1b482eca-bede-4de8-88a8-bbb6ca7e24cd) - Sovern
 - [Never Have I Ever: Automated](https://vrchat.com/home/world/wrld_c51677d1-dca4-42a2-a749-03d7b0f1a4e8) - Twisty10000
 - [CyberLove Okinawa ˸˸˸ 沖縄](https://vrchat.com/home/world/wrld_f6f4bb4f-5abf-4fa4-b07d-dae59c182331) - Artsy Glitch
