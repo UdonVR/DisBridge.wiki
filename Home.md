@@ -44,7 +44,7 @@ If you'd like to know more about this, you can read the Wiki here, read through 
 - KAIZEN
 - REFLECT
 - El Pecado
-- rhythm
+- rhythm - [discord](https://discord.gg/ybGNkKPwUq)
 
 **Communities:**
 - The Dragon Server - [discord](https://discord.gg/dragonserver)
