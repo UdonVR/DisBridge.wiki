@@ -45,4 +45,7 @@ If you'd like to know more about this, you can read the Wiki here, read through 
 - REFLECT
 - El Pecado
 - rhythm
+
+**Communities:**
+- The Dragon Server - [discord](https://discord.gg/dragonserver)
 <br>*Want your world here? DM me - @childofthebeast*
